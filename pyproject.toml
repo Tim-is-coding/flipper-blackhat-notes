@@ -1,0 +1,14 @@
+[project]
+name = "flipper-blackhat-notes"
+version = "0.1.0"
+description = "Notes and a serial console helper for the Flipper Blackhat R2"
+requires-python = ">=3.10"
+dependencies = ["pyserial>=3.5"]
+license = "MIT"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "UP", "I"]

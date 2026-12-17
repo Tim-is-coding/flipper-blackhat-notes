@@ -8,6 +8,7 @@ Commands:
 
 Needs pyserial (pip install pyserial).
 """
+
 from __future__ import annotations
 
 import argparse
@@ -45,7 +46,7 @@ def extract(text: str) -> str | None:
     The echo contains the markers too ("echo __BH_START__; ..."), so the real output is the part
     after a line that consists of the start marker alone.
     """
-    m = re.search(rf"(?m)^{MARK_START}\n(.*?)^{MARK_END}$", text, re.S)
+    m = re.search(rf"(?m)^{MARK_START}\n(.*?)^{MARK_END}$", text, re.DOTALL)
     return m.group(1).rstrip("\n") if m else None
 
 

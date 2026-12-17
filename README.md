@@ -1,5 +1,7 @@
 # flipper-blackhat-notes
 
+[![tests](https://github.com/Tim-is-coding/flipper-blackhat-notes/actions/workflows/tests.yml/badge.svg)](https://github.com/Tim-is-coding/flipper-blackhat-notes/actions/workflows/tests.yml)
+
 Field notes and small tools from bringing up a **Flipper Blackhat R2** (Allwinner A33 add-on board
 for the Flipper Zero) with **BlackhatOS v1.6** (Armbian, kali-rolling) from a macOS host.
 
